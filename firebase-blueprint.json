@@ -1,0 +1,161 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Authenticated user's business profile metadata.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID matching request.auth.uid."
+        },
+        "bizName": {
+          "type": "string",
+          "description": "Default business or company name."
+        },
+        "email": {
+          "type": "string",
+          "description": "Owner email address."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set on creation via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated on writes via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "bizName", "email", "createdAt", "updatedAt"]
+    },
+    "Invoice": {
+      "title": "Invoice",
+      "description": "A user-authored invoice with business details, client details, line items, adjustments, and notes.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID matching request.auth.uid."
+        },
+        "logo": {
+          "type": "string",
+          "description": "Optional compressed Base64 data URI for the company logo (max 250000 chars)."
+        },
+        "bizName": {
+          "type": "string",
+          "description": "Business / company name."
+        },
+        "bizEmail": {
+          "type": "string",
+          "description": "Business email address."
+        },
+        "bizPhone": {
+          "type": "string",
+          "description": "Business phone number."
+        },
+        "bizAddress": {
+          "type": "string",
+          "description": "Business mailing address."
+        },
+        "invNumber": {
+          "type": "string",
+          "description": "Invoice display identifier."
+        },
+        "invCurrency": {
+          "type": "string",
+          "enum": ["$", "€", "£", "₹", "¥", "A$", "C$"],
+          "description": "Currency symbol used for amounts."
+        },
+        "invDate": {
+          "type": "string",
+          "description": "Issue date formatted as YYYY-MM-DD."
+        },
+        "invDue": {
+          "type": "string",
+          "description": "Due date formatted as YYYY-MM-DD."
+        },
+        "clientCompany": {
+          "type": "string",
+          "description": "Client company name."
+        },
+        "clientName": {
+          "type": "string",
+          "description": "Client primary contact name."
+        },
+        "clientEmail": {
+          "type": "string",
+          "description": "Client email address."
+        },
+        "clientPhone": {
+          "type": "string",
+          "description": "Client phone number."
+        },
+        "clientAddress": {
+          "type": "string",
+          "description": "Client billing address."
+        },
+        "items": {
+          "type": "array",
+          "description": "Bounded list (max 100) of invoice line item maps containing id, description, quantity, price, and tax."
+        },
+        "discount": {
+          "type": "number",
+          "description": "Fixed discount amount (>= 0)."
+        },
+        "shipping": {
+          "type": "number",
+          "description": "Shipping or handling charge (>= 0)."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Payment terms and notes."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set on creation via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated on writes via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "logo",
+        "bizName",
+        "bizEmail",
+        "bizPhone",
+        "bizAddress",
+        "invNumber",
+        "invCurrency",
+        "invDate",
+        "invDue",
+        "clientCompany",
+        "clientName",
+        "clientEmail",
+        "clientPhone",
+        "clientAddress",
+        "items",
+        "discount",
+        "shipping",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-private business profile document."
+    },
+    "/users/{userId}/invoices/{invoiceId}": {
+      "schema": { "$ref": "#/entities/Invoice" },
+      "description": "Owner-private saved invoices keyed by sanitized invoice number."
+    }
+  }
+}

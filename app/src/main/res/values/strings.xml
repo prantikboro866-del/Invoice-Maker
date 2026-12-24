@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Invoice Maker</string>
+    <string name="app_subtitle">Create professional invoices in seconds</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_tagline">Secure cloud sync for all your invoices across devices.</string>
+    <string name="sign_out">Sign out</string>
+    <string name="tab_business">Business</string>
+    <string name="tab_client">Client</string>
+    <string name="tab_items">Items</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_saved">Saved</string>
+
+    <string name="section_business_details">Your Business Details</string>
+    <string name="section_invoice_metadata">Invoice Metadata</string>
+    <string name="section_client_details">Client Details</string>
+    <string name="section_invoice_items">Invoice Items</string>
+    <string name="section_extra_config">Extra Configurations</string>
+    <string name="section_saved_invoices">Saved Invoices</string>
+    <string name="saved_invoices_desc">Access your securely saved invoices stored in the cloud.</string>
+
+    <string name="label_company_logo">Company Logo</string>
+    <string name="upload_logo">Upload Logo (PNG, JPG)</string>
+    <string name="remove_logo">Remove logo</string>
+    <string name="label_company_name">Company Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_address">Address</string>
+    <string name="label_invoice_number">Invoice Number</string>
+    <string name="label_currency">Currency</string>
+    <string name="label_issue_date">Issue Date</string>
+    <string name="label_due_date">Due Date</string>
+
+    <string name="label_client_company">Client Business Name</string>
+    <string name="label_client_contact">Primary Contact Name</string>
+    <string name="label_billing_address">Billing Address</string>
+
+    <string name="label_item_description">Item / Service Description</string>
+    <string name="label_quantity">Quantity</string>
+    <string name="label_unit_price">Unit Price</string>
+    <string name="label_tax_percent">Tax (%)</string>
+    <string name="label_discount">Discount (Fixed)</string>
+    <string name="label_shipping">Shipping / Handling</string>
+    <string name="label_notes">Payment Terms / Notes</string>
+
+    <string name="action_add_item">Add Item</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_demo_data">Demo Data</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save_invoice">Save Invoice</string>
+    <string name="action_print">Print</string>
+    <string name="action_download_pdf">Download PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="live_preview">Live Preview</string>
+    <string name="current_items">Current Items</string>
+    <string name="empty_items">No items added yet</string>
+    <string name="empty_items_hint">Add a line item above to populate your invoice.</string>
+    <string name="empty_saved">No saved invoices found</string>
+    <string name="empty_saved_hint">Tap Save Invoice to securely back up an invoice to the cloud.</string>
+    <string name="empty_preview_table">Add line items to populate this table</string>
+
+    <string name="invoice_heading">INVOICE</string>
+    <string name="bill_to">Bill To:</string>
+    <string name="notes_and_terms">Notes &amp; Payment Terms</string>
+    <string name="thank_you_business">Thank you for your business!</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax_total">Tax Total</string>
+    <string name="discount">Discount</string>
+    <string name="shipping">Shipping</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="balance_due">Balance Due:</string>
+
+    <string name="fallback_company">Your Company Name</string>
+    <string name="fallback_biz_email">email@company.com</string>
+    <string name="fallback_phone">+1 (555) 000-1234</string>
+    <string name="fallback_biz_address">123 Street Address, City, State</string>
+    <string name="fallback_inv_number">INV-00000</string>
+    <string name="fallback_date">YYYY-MM-DD</string>
+    <string name="fallback_client_company">Client Company Name</string>
+    <string name="fallback_client_name">Contact Name</string>
+    <string name="fallback_client_email">client@email.com</string>
+    <string name="fallback_client_phone">+1 (555) 000-0000</string>
+    <string name="fallback_client_address">Billing Address, City, State</string>
+    <string name="fallback_notes">Payment is due upon receipt unless specified. Thank you!</string>
+
+    <string name="dialog_clear_items_title">Remove All Items?</string>
+    <string name="dialog_clear_items_body">Are you sure you want to remove all line items from the current invoice?</string>
+    <string name="dialog_reset_form_title">Clear Current Invoice?</string>
+    <string name="dialog_reset_form_body">This clears all current invoice details. Your saved cloud invoices will not be affected.</string>
+    <string name="dialog_delete_invoice_title">Delete Saved Invoice?</string>
+    <string name="dialog_delete_invoice_body">Are you sure you want to permanently delete invoice %1$s from the cloud?</string>
+</resources>

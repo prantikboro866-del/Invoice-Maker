@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Maker",
+  "description": "Clean and modern invoice generator with live preview, PDF export, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
